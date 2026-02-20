@@ -1,0 +1,269 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #0f0f0f;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 25px;
+  background: #151515;
+  border-bottom: 1px solid #222;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo i { color: #ff0033; font-size: 28px; }
+
+.header-buttons {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.header-buttons button {
+  background: #1f1f1f;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.header-buttons button:hover {
+  background: #ff0033;
+}
+
+.ruta {
+  padding: 10px 25px;
+  background: #111;
+  border-bottom: 1px solid #222;
+  font-size: 13px;
+}
+
+/* LAYOUT */
+.main-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr 380px;
+  height: calc(100vh - 120px);
+}
+
+/* GALERÍA */
+.gallery {
+  overflow-y: auto;
+  padding: 15px;
+  border-right: 1px solid #222;
+  background: #121212;
+}
+
+.card {
+  background: #1c1c1c;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  cursor: grab;
+}
+
+.card:hover { background: #2a2a2a; }
+
+/* PLAYER */
+.player-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: black;
+  padding: 20px;
+}
+
+video {
+  width: 100%;
+  max-width: 900px;
+  max-height: 65vh;
+  border-radius: 8px;
+}
+
+/* CONTADOR GRANDE */
+.contador-superior {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 900px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+.contador-superior span {
+  font-size: 28px;
+  color: #ff0033;
+}
+
+/* INFO PANEL */
+.info-panel {
+  margin-top: 15px;
+  display: flex;
+  gap: 25px;
+  font-size: 13px;
+  color: #ccc;
+}
+
+/* PROGRAMACIÓN */
+.programacion {
+  border-left: 1px solid #222;
+  padding: 15px;
+  overflow-y: auto;
+  background: #141414;
+}
+
+.programacion.hidden { display: none; }
+
+.programacion-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.programacion-header input {
+  padding: 6px;
+  background: #1f1f1f;
+  border: 1px solid #333;
+  color: white;
+  border-radius: 6px;
+}
+
+.programacion-header button {
+  padding: 8px;
+  background: #ff0033;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+/* BLOQUES */
+.bloque {
+  background: #1a1a1a;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.bloque-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.bloque-header span { color: #ffd000; }
+
+.drop-zone {
+  min-height: 40px;
+  border: 1px dashed #444;
+  padding: 5px;
+  border-radius: 6px;
+}
+
+.clip-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px;
+  background: #222;
+  margin-bottom: 4px;
+  border-radius: 5px;
+  cursor: grab;
+}
+
+.clip-activo {
+  color: #ff0033;
+  font-weight: bold;
+}
+
+.clip-siguiente {
+  color: #00ff88;
+  font-weight: bold;
+}
+
+.bloque.activo {
+  border: 2px solid #ff0033;
+}
+
+.agregar-bloque {
+  width: 100%;
+  padding: 8px;
+  background: #222;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.logo-img {
+  height: 40px;
+  width: auto;
+}
+/* =========================
+   LOGO DERECHO GRANDE
+========================= */
+
+.logo-derecha {
+  height: 90px;
+  width: auto;
+  object-fit: contain;
+}
+/* =========================
+   CONTADORES SUPERIORES PRO
+========================= */
+
+.contador-superior {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  width: 100%;
+  max-width: 900px;
+  margin-bottom: 15px;
+}
+
+.contador-box {
+  flex: 1;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.6);
+}
+
+.contador-label {
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 5px;
+}
+
+.contador-value {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+.contador-clip {
+  border: 2px solid #ff0033;
+  box-shadow: 0 0 15px rgba(255,0,51,0.5);
+}
+
+.contador-clip .contador-value {
+  color: #ff0033;
+}

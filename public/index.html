@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>PlayerWEB</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="header-left">
+        <div class="logo">
+          <i class="fa-solid fa-play-circle"></i>
+          <h1>PlayerWEB</h1>
+        </div>
+
+        <div class="header-buttons">
+          <button id="selectBtn">
+            <i class="fa-solid fa-folder-open"></i>
+            Seleccionar Carpeta
+          </button>
+
+          <button id="crearProgramacionBtn">
+            <i class="fa-solid fa-list"></i>
+            Programación
+          </button>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <img src="../assets/logo.png" class="logo-derecha" />
+      </div>
+    </header>
+
+    <div id="currentPath" class="ruta">📂 Ninguna carpeta seleccionada</div>
+
+    <div class="main-layout">
+      <!-- GALERÍA -->
+      <section id="gallery" class="gallery"></section>
+
+      <!-- PLAYER -->
+      <section class="player-section">
+        <div class="contador-superior">
+          <div class="contador-box">
+            <div class="contador-label">Total Bloque</div>
+            <div class="contador-value" id="contadorTotalGrande">00:00</div>
+          </div>
+
+          <div class="contador-box">
+            <div class="contador-label">Restante Bloque</div>
+            <div class="contador-value" id="contadorRestanteGrande">00:00</div>
+          </div>
+
+          <div class="contador-box contador-clip">
+            <div class="contador-label">Faltan Clip</div>
+            <div class="contador-value" id="contadorClipGrande">00:00</div>
+          </div>
+        </div>
+
+        <video id="player" controls></video>
+
+        <div class="info-panel">
+          <div>📦 Bloque: <span id="bloqueActual">-</span></div>
+          <div>🎬 Clip: <span id="clipActual">-</span></div>
+          <div>⏱ Total Bloque: <span id="totalBloque">00:00</span></div>
+          <div>⏳ Faltan Clip: <span id="countdownClip">00:00</span></div>
+          <div>🕒 Faltan Bloque: <span id="countdownBloque">00:00</span></div>
+        </div>
+      </section>
+
+      <!-- PROGRAMACIÓN -->
+      <section id="programacionPanel" class="programacion hidden">
+        <div class="programacion-header">
+          <input type="text" placeholder="Nombre del programa" />
+          <input type="date" />
+          <input type="time" />
+          <button id="reproducirBtn">
+            <i class="fa-solid fa-play"></i> Reproducir
+          </button>
+        </div>
+
+        <div id="bloquesContainer"></div>
+
+        <button id="agregarBloqueBtn" class="agregar-bloque">
+          + Agregar Bloque
+        </button>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
